@@ -1,0 +1,61 @@
+export const YARN_WEIGHTS = [
+  { value: "lace", label: "Lace / Thread (0)", mmRange: "1.5–2.25 mm", examples: "doilies, lace shawls" },
+  { value: "fingering", label: "Fingering / Sock (1)", mmRange: "2.25–3.5 mm", examples: "socks, delicate shawls" },
+  { value: "sport", label: "Sport / Baby (2)", mmRange: "3.5–4.5 mm", examples: "baby items, light garments" },
+  { value: "dk", label: "DK / Light Worsted (3)", mmRange: "4.5–5.5 mm", examples: "hats, lightweight sweaters" },
+  { value: "worsted", label: "Worsted / Medium (4)", mmRange: "5.0–6.0 mm", examples: "scarves, blankets, hats" },
+  { value: "aran", label: "Aran / Bulky (5)", mmRange: "5.0–6.5 mm", examples: "sweaters, thick blankets" },
+  { value: "bulky", label: "Bulky / Chunky (6)", mmRange: "6.5–9.0 mm", examples: "rugs, thick scarves, bags" },
+  { value: "super-bulky", label: "Super Bulky (7)", mmRange: "9.0–15.0 mm", examples: "arm-knit style blankets, baskets" },
+  { value: "jumbo", label: "Jumbo (8)", mmRange: "15.0+ mm", examples: "giant blankets, poufs" },
+] as const;
+
+export const HOOK_SIZES = [
+  { us: "B-1", metric: "2.25 mm" },
+  { us: "C-2", metric: "2.75 mm" },
+  { us: "D-3", metric: "3.25 mm" },
+  { us: "E-4", metric: "3.5 mm" },
+  { us: "F-5", metric: "3.75 mm" },
+  { us: "G-6", metric: "4.0 mm" },
+  { us: "7", metric: "4.5 mm" },
+  { us: "H-8", metric: "5.0 mm" },
+  { us: "I-9", metric: "5.5 mm" },
+  { us: "J-10", metric: "6.0 mm" },
+  { us: "K-10.5", metric: "6.5 mm" },
+  { us: "L-11", metric: "8.0 mm" },
+  { us: "M/N-13", metric: "9.0 mm" },
+  { us: "N/P-15", metric: "10.0 mm" },
+  { us: "P/Q", metric: "15.0 mm" },
+  { us: "Q", metric: "16.0 mm" },
+  { us: "S", metric: "19.0 mm" },
+] as const;
+
+export const YARN_WEIGHT_YARDAGE: Record<string, { label: string; typical: string }> = {
+  lace:        { label: "Lace",       typical: "400–800 yds/skein" },
+  fingering:   { label: "Fingering",  typical: "400–500 yds/skein" },
+  sport:       { label: "Sport",      typical: "200–300 yds/skein" },
+  dk:          { label: "DK",         typical: "200–250 yds/skein" },
+  worsted:     { label: "Worsted",    typical: "180–220 yds/skein" },
+  aran:        { label: "Aran",       typical: "150–200 yds/skein" },
+  bulky:       { label: "Bulky",      typical: "100–130 yds/skein" },
+  "super-bulky": { label: "Super Bulky", typical: "50–100 yds/skein" },
+  jumbo:       { label: "Jumbo",      typical: "30–50 yds/skein" },
+};
+
+export const PROJECT_YARDAGE_REFERENCE = {
+  coaster:       "9–20 yards",
+  dishcloth:     "40–60 yards",
+  smallAmigurumi:"20–100 yards",
+  headband:      "50–100 yards",
+  potHolder:     "60–100 yards",
+  cowl:          "100–200 yards",
+  hat:           "200–300 yards",
+  mittens:       "100–200 yards",
+  smallBag:      "150–250 yards",
+  scarf:         "375–600 yards",
+  shawl:         "375–550 yards",
+  socks:         "250–450 yards",
+  babyBlanket:   "750–1500 yards",
+  cardigan:      "1000–2000 yards",
+  throwBlanket:  "1600–3750 yards",
+};
